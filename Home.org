@@ -6,7 +6,7 @@ This Wiki serves as a comprehensive guide to the various automation programs and
 
 *** Automated Garage Doors
 
-(Description of the Automated Garage Doors) [[https://github.com/MinercoinDEV/SIEMENS-LOGO-FBD/wiki/Automated-Garage-Doors-‐-detailed][Read More]]
+(Description of the Automated Garage Doors) [[https://github.com/MinercoinDEV/SIEMENS-LOGO-FBD/wiki/Automated-Garage-Doors][Read More]]
 
 *** Robotic Arm Control
 
