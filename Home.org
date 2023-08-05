@@ -14,7 +14,7 @@ This Wiki serves as a comprehensive guide to the various automation programs and
 
 *** Hallway Light Control
 
-(Description of the Hallway Light Control program) [[link-to-detailed-page][Read More]]
+(Description of the Hallway Light Control program) [[https://github.com/MinercoinDEV/SIEMENS-LOGO-FBD/wiki/Hallway-Lighting-Automation-System][Read More]]
 
 *** Traffic Light Control
 
