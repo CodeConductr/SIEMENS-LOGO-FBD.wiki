@@ -1,4 +1,4 @@
-# * Automatic Garage Door Control
+#  Automatic Garage Door Control
 
 - When a car approaches the door, i.e., when the input optical sensor (I3) is activated, the door opens automatically (Q1).
 - When a car passes by the garage door, i.e., when the output optical sensor (I4) is deactivated, it closes automatically (Q2).
