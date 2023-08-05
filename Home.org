@@ -1,0 +1,21 @@
+* Welcome to the Automation Systems Wiki
+
+This Wiki serves as a comprehensive guide to the various automation programs and control systems developed with Siemens Logo! Soft Comfort software, housed in this repository. Each program is designed with a specific automation task in mind, and this Wiki provides a detailed explanation of each one.
+
+** Programs
+
+*** Automated Garage Doors
+
+(Description of the Automated Garage Doors) [[link-to-detailed-page][Read More]]
+
+*** Robotic Arm Control
+
+(Description of the Robotic Arm Control program) [[link-to-detailed-page][Read More]]
+
+*** Hallway Light Control
+
+(Description of the Hallway Light Control program) [[link-to-detailed-page][Read More]]
+
+*** Traffic Light Control
+
+(Description of the Traffic Light Control program) [[link-to-detailed-page][Read More]]
